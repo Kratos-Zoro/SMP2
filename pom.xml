@@ -10,9 +10,9 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.ey</groupId>
-	<artifactId>SMP4</artifactId>
+	<artifactId>SMP5</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SMP2</name>
+	<name>SMP5</name>
 	<description>Demo project for Student Management Portal 4</description>
 	<url />
 	<licenses>

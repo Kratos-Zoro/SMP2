@@ -1,15 +1,20 @@
 package com.ey.service;
 
-import java.util.List;
-
 import com.ey.dto.QuizQuestionDto;
 
+import java.util.List;
+
 public interface QuizQuestionService {
-    QuizQuestionDto createQuestion(QuizQuestionDto quizQuestionDto);
-    QuizQuestionDto getQuestionById(Long id);
+
+    QuizQuestionDto createQuestion(QuizQuestionDto dto);
+
     List<QuizQuestionDto> getAllQuestions();
-    QuizQuestionDto updateQuestion(Long id, QuizQuestionDto quizQuestionDto);
+
+    QuizQuestionDto getQuestionById(Long id);
+
+    List<QuizQuestionDto> getQuestionsByTeacher(Long teacherId);
+
+    QuizQuestionDto updateQuestion(Long id, QuizQuestionDto dto);
+
     void deleteQuestion(Long id);
 }
-
-

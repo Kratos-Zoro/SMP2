@@ -15,3 +15,4 @@ public class LoginResponseDto {
 		this.token = token;
 	}
 }
+
